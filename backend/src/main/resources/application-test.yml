@@ -1,0 +1,45 @@
+spring:
+  main:
+    allow-bean-definition-overriding: true
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration
+      - org.springframework.boot.autoconfigure.data.redis.RedisRepositoriesAutoConfiguration
+  jpa:
+    show-sql: false
+
+management:
+  health:
+    redis:
+      enabled: false
+    db:
+      enabled: true
+
+app:
+  supabase:
+    jwt-secret: test-supabase-jwt-secret-key-32chars!!
+    url: http://localhost:54321
+    storage-bucket: resumes
+  security:
+    rate-limit:
+      enabled: false
+  auth:
+    admin-emails: admin@example.com
+  openai:
+    enabled: false
+    api-key: test-key
+  rag:
+    default-top-k: 5
+    max-top-k: 20
+    default-similarity-threshold: 0.05
+  resume:
+    max-file-size-bytes: 1048576
+    chunk-size: 400
+    chunk-overlap: 40
+
+logging:
+  level:
+    com.autojobapply: INFO
+    org.springframework.security: WARN
+    org.testcontainers: INFO
+
