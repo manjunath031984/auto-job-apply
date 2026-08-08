@@ -1,0 +1,41 @@
+spring:
+  datasource:
+    url: ${DATABASE_URL}
+    username: ${DATABASE_USERNAME}
+    password: ${DATABASE_PASSWORD}
+    hikari:
+      maximum-pool-size: 20
+  jpa:
+    show-sql: false
+
+server:
+  shutdown: graceful
+  forward-headers-strategy: framework
+
+spring.lifecycle:
+  timeout-per-shutdown-phase: 45s
+
+logging:
+  level:
+    root: WARN
+    com.autojobapply: INFO
+
+management:
+  endpoint:
+    health:
+      show-details: never
+  health:
+    redis:
+      enabled: true
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+app:
+  security:
+    rate-limit:
+      enabled: true
+      requests-per-minute: 60

@@ -1,0 +1,13 @@
+target/
+.idea/
+*.iml
+.git/
+.gitignore
+.env
+.env.*
+!.env.example
+*.md
+.DS_Store
+**/__pycache__/
+*.log
+.mvn/wrapper/maven-wrapper.jar

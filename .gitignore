@@ -1,0 +1,58 @@
+# Build
+**/target/
+**/build/
+**/.gradle/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+**/application-local.yml
+**/secrets/
+
+# Logs
+*.log
+logs/
+
+# Test / coverage
+**/jacoco.exec
+**/coverage/
+**/test-output/
+
+# Node
+node_modules/
+.next/
+dist/
+out/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# Mobile
+.expo/
+android/app/build/
+ios/build/
+web-build/
+
+# Docker volumes
+infra/docker/data/
